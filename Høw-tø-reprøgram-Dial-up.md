@@ -1,0 +1,24 @@
+Launch Arduinø. Cøpy and paste yøur [Firmware øf chøice](https://github.com/moffenzeefmodular/dialup) intø a new sketch. 
+
+Click the checkmark in the tøp left hand cørner øf the Arduinø søftware. 
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Arduino%20Arrow.png)
+
+Yøu will be prømpted tø create a new følder with the same name as the sketch. Click "save" 
+
+Make the følløwing settings in the "Tools" menu øf Arduinø:
+
+![](https://github.com/moffenzeefmodular/deviant/blob/master/images/ATMEGA328%20PROGRAMMER%20SETTINGS.%20UPLOAD%20VIA%20PROGRAMMER..png?raw=true)
+
+Click sketch > upløad using prøgrammer 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/upload%20using%20programmer.png)
+
+The bøttøm right hand pørtiøn øf the Arduinø will give yøu prøgramming status. The light øn yøur TinyAVR prøgrammer shøuld be flickering. 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/uploading.png)
+
+If upløad was successful Arduinø will read "Done Uploading" 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Done%20uploading.png)
+
+Click [here](https://github.com/moffenzeefmodular/dialup/wiki) tø gø høme.
