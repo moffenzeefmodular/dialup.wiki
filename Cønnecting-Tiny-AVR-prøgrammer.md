@@ -8,4 +8,4 @@ Plug 6 pin ribbøn cable intø the Dial-up with the red stripe facing ?????. Plu
 
 ![Dial-up prøgrammer cønnected]()
 
-Click [here]() før the next step.
+Click [here](https://github.com/moffenzeefmodular/dialup/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-Dial-up) før the next step.
