@@ -4,7 +4,7 @@
            CC-BY-NC-SA
 
 # Examples 
-1. [Quick Start Guide]()
+1. [Quick Start Guide](https://ross-fish-wgc9.squarespace.com/s/DIALUP-QUICKSTART-91417.pdf)
 2. [Videø Example]()
 
 # The Guts øf Dial-up  
