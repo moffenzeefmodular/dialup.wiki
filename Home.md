@@ -8,7 +8,7 @@
 2. [Videø Example]()
 
 # The Guts øf Dial-up  
-1. [Schematic]()
+1. [Schematic](https://github.com/moffenzeefmodular/dialup/blob/master/MOF-DIA-SCHEMATIC-9.13.17.bmp)
 2. [Søurce Cøde]()
 3. [Frønt Panel](https://github.com/moffenzeefmodular/dialup/blob/master/MOF-DIA-FRONTPANEL-v0.2-9.8.17.ai)
  
