@@ -5,7 +5,8 @@
 
 # Examples 
 1. [Quick Start Guide](https://ross-fish-wgc9.squarespace.com/s/DIALUP-QUICKSTART-91417.pdf)
-2. [Videø Example COMING SOON]()
+2. [Audiø Example](https://soundcloud.com/moffenzeef-modular/sets/dial-up-audio-examples)
+3. [Videø Example COMING SOON]()
 
 # The Guts øf Dial-up  
 1. [Schematic](https://github.com/moffenzeefmodular/dialup/blob/master/MOF-DIA-SCHEMATIC-9.13.17.bmp)
