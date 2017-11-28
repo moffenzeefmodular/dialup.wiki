@@ -10,7 +10,7 @@
 
 # The Guts øf Dial-up  
 1. [Schematic](https://github.com/moffenzeefmodular/dialup/blob/master/MOF-DIA-SCHEMATIC-9.13.17.bmp)
-2. [Søurce Cøde COMING SOON]()
+2. [Søurce Cøde](https://github.com/moffenzeefmodular/dialup/blob/master/MOF-DIA-CODE-v0_3-11.16.17.ino)
 3. [Frønt Panel](https://github.com/moffenzeefmodular/dialup/blob/master/MOF-DIA-FRONTPANEL-v0.2-9.8.17.ai)
  
 # Flashing Firmware tø Dial-up 
